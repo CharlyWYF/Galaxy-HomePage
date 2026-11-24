@@ -255,7 +255,7 @@ function pointerDown(e){
  if(e.pointerType==='touch'){pendingClick=null;}
  if(!pointers.size){moved=false;lastGesture=null;}
  const label=e.target.closest?.('.node-label');
- pointers.set(e.pointerId,{x:e.clientX,y:e.clientY,startX:e.clientX,startY:e.clientY,rotate:e.button===2,node:nodes.find(n=>n.label===label)});
+ pointers.set(e.pointerId,{x:e.clientX,y:e.clientY,startX:e.clientX,startY:e.clientY,rotate:e.button===2||(e.pointerType!=='touch'&&e.button===0&&e.shiftKey),node:nodes.find(n=>n.label===label)});
  if(pointers.size>1){cancelTouchTap();moved=true;lastGesture=measureGesture([...pointers.values()]);dismissTouchInfo();}
  if(e.pointerType!=='touch')hideInfoSoon();
  canvas.style.cursor='grabbing';
