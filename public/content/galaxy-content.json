@@ -104,6 +104,18 @@
       "color": "#bf8c58"
     },
     {
+      "id": "sparkl",
+      "name": "逆潮",
+      "url": "https://sparkl.charlyw.top/",
+      "desc": "逆潮 · HIGHWATER。沿着蓝白色的航线，开启一段新的冒险。",
+      "group": "playground",
+      "x": 22,
+      "z": 14,
+      "radius": 1.8,
+      "color": "#4d86c6",
+      "accentColor": "#e7f3ff"
+    },
+    {
       "id": "minecraft",
       "name": "Minecraft",
       "url": "https://playmc.charlyw.top/",
