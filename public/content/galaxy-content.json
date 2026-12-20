@@ -37,6 +37,18 @@
       "color": "#7a9a88"
     },
     {
+      "id": "finder-agent",
+      "name": "寻物 Agent",
+      "url": "http://ddns.charlyw.top:8765/",
+      "desc": "让 Agent 帮你寻找物品，把遗落的线索重新串联起来。",
+      "group": "explore",
+      "x": -21,
+      "z": -25,
+      "radius": 1.9,
+      "color": "#e9e4d6",
+      "accentColor": "#b8d7a5"
+    },
+    {
       "id": "nextchat",
       "name": "NextChat",
       "url": "https://chat.charlyw.top",
